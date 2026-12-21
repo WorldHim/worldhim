@@ -19,6 +19,9 @@
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/WorldHim/worldhim/snake/github-contribution-grid-snake.svg">
 </picture>
 
+</div>
+
+## Recent Blogs
 <!-- START_SECTION:blog -->
 * <a href='https://www.cnblogs.com/WorldHim/p/23460221/jdc-ax1800pro' target='_blank'>京东云「亚瑟」AX1800 Pro r4546 免拆机刷 OpenWrt - WorldHim</a> - 2026-10-27
 * <a href='https://www.cnblogs.com/WorldHim/p/mc-1_16-multiplayer.html' target='_blank'>对 Minecraft Java 1.16 离线登录无法使用多人游戏的解决方案 - WorldHim</a> - 2023-06-10
@@ -26,5 +29,3 @@
 * <a href='https://www.cnblogs.com/WorldHim/p/rtk8822ce.html' target='_blank'>Realtek 8822CE 无线网卡折腾记录 - WorldHim</a> - 2022-12-04
 * <a href='https://www.cnblogs.com/WorldHim/p/solution-luogu-p8268.html' target='_blank'>洛谷 P8268 [USACO22OPEN] Alchemy B 题解 - WorldHim</a> - 2022-10-15
 <!-- END_SECTION:blog -->
-
-</div>
