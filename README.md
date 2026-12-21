@@ -1,11 +1,23 @@
 # 👋 Hi, there!
-来自浙江绍兴的中国学生，高强度网上冲浪选手</br>
-随机捕猎有趣的项目，也写一些有意思的项目</br>
-技术栈是 Python 与 C++ 对其他语言一窍不通</br>
-各大平台同名，可以任选一个喜欢的地方找到我 😉
 
----
+<div align="center">
 
-<img src="/github-metrics.svg" alt="Metrics" width="100%">
+![Per aspera ad astra](assets/typing.svg)
 
-[![](https://fastly.jsdelivr.net/gh/WorldHim/worldhim@main/assets/bottom.svg)](https://github.com/WorldHim)
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=WorldHim&rank_icon=percentile&custom_title=WorldHim&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=light_github">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=WorldHim&rank_icon=percentile&custom_title=WorldHim&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=dark_github">
+  <img alt="github contribution grid snake animation" src="https://github-stats-extended.vercel.app/api?username=WorldHim&rank_icon=percentile&custom_title=WorldHim&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=light_github">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/WorldHim/worldhim/snake/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WorldHim/worldhim/snake/github-contribution-grid-snake-dark.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/WorldHim/worldhim/snake/github-contribution-grid-snake.svg">
+</picture>
+
+<!-- START_SECTION:blog -->
+<!-- END_SECTION:blog -->
+
+</div>
