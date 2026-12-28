@@ -14,4 +14,4 @@ jobs:
     steps:
       - uses: zylele/social-readme@v1.0.0
         with:
-          blog_rss_link: https://feed.cnblogs.com/blog/u/605939/rss/
+          blog_rss_link: https://blog.worldhim.cc/index.xml
