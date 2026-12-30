@@ -26,7 +26,7 @@
 <!-- START_SECTION:blog -->
 * <a href='https://blog.worldhim.cc/p/jdc-ax1800pro-openwrt/' target='_blank'>京东云「亚瑟」AX1800 Pro 免拆机刷 OpenWrt</a> - Wed, 28 Oct 2026 00:05:00 +0800
 * <a href='https://blog.worldhim.cc/p/lg-p12333/' target='_blank'>洛谷 P12333 n 方排序 题解</a> - Sat, 26 Apr 2025 11:20:00 +0800
+* <a href='https://blog.worldhim.cc/p/mc-neoforge-split-response/' target='_blank'>Neoforge 与 Forge 决裂的背后</a> - Fri, 11 Aug 2023 06:05:00 +0800
 * <a href='https://blog.worldhim.cc/p/mc-1_16-multiplayer/' target='_blank'>Minecraft 1.16 离线登录无法使用多人游戏的解决方案</a> - Sat, 10 Jun 2023 18:04:00 +0800
 * <a href='https://blog.worldhim.cc/p/burger-king/' target='_blank'>I Have a DREAM</a> - Fri, 19 May 2023 20:30:00 +0800
-* <a href='https://blog.worldhim.cc/p/lg-p8932/' target='_blank'>洛谷 P8932 [JRKSJ R7] Clock Paradox 题解</a> - Mon, 09 Jan 2023 17:32:00 +0800
 <!-- END_SECTION:blog -->
